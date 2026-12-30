@@ -28,13 +28,26 @@ h1 {
 table {
   width: min(var(--tabell-bredd), 100%);
   height: var(--tabell-hojd);
-  border: 1px solid var(--farg-ram);
+  border: 0;
   border-spacing: 0;
   border-collapse: separate;
   border-radius: var(--avstand-12);
   overflow: hidden;
   table-layout: fixed;
   background: var(--farg-vit);
+  box-shadow: inset 0 0 0 1px var(--farg-ram);
+}
+
+.kolumn-uppgift {
+  width: var(--kolumn-uppgift);
+}
+
+.kolumn-datum {
+  width: var(--kolumn-datum);
+}
+
+.kolumn-status {
+  width: var(--kolumn-status);
 }
 
 thead {
@@ -60,20 +73,11 @@ th {
   border-bottom: var(--avstand-0);
 }
 
-th:nth-child(1),
-td:nth-child(1) {
-  width: var(--kolumn-uppgift);
-}
-
-th:nth-child(2),
 td:nth-child(2) {
-  width: var(--kolumn-datum);
   color: var(--farg-morkgra);
 }
 
-th:nth-child(3),
 td:nth-child(3) {
-  width: var(--kolumn-status);
   color: var(--farg-morkgra);
   font-size: var(--text-14);
   font-weight: 700;
