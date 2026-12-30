@@ -1,0 +1,130 @@
+@import url("../../variabler.css");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: var(--avstand-0);
+  color: var(--farg-text);
+  background: var(--farg-vit);
+  font-family: Inter, Arial, sans-serif;
+}
+
+.vy {
+  width: min(1440px, 100%);
+  min-height: 647px;
+  padding: var(--avstand-48);
+  background: var(--farg-vit);
+}
+
+h1 {
+  margin: var(--avstand-0) var(--avstand-0) var(--avstand-32);
+  font-size: var(--text-32);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+table {
+  width: min(var(--tabell-bredd), 100%);
+  height: var(--tabell-hojd);
+  border: 1px solid var(--farg-ram);
+  border-spacing: 0;
+  border-collapse: separate;
+  border-radius: var(--avstand-12);
+  overflow: hidden;
+  table-layout: fixed;
+  background: var(--farg-vit);
+}
+
+thead {
+  height: 72px;
+  background: var(--farg-bakgrund);
+}
+
+th,
+td {
+  height: var(--rad-hojd);
+  padding: var(--avstand-0) var(--avstand-20);
+  text-align: left;
+  font-size: var(--text-16);
+  vertical-align: middle;
+  border-bottom: 1px solid var(--farg-avdelare);
+}
+
+th {
+  height: 72px;
+  color: var(--farg-morkgra);
+  font-size: var(--text-14);
+  font-weight: 700;
+  border-bottom: var(--avstand-0);
+}
+
+th:nth-child(1),
+td:nth-child(1) {
+  width: var(--kolumn-uppgift);
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  width: var(--kolumn-datum);
+  color: var(--farg-morkgra);
+}
+
+th:nth-child(3),
+td:nth-child(3) {
+  width: var(--kolumn-status);
+  color: var(--farg-morkgra);
+  font-size: var(--text-14);
+  font-weight: 700;
+}
+
+tbody tr:last-child td {
+  border-bottom: var(--avstand-0);
+}
+
+.status-aktion {
+  display: table-cell;
+}
+
+.status-aktion span {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.status-aktion button {
+  float: right;
+  width: var(--knapp-bredd);
+  height: var(--knapp-hojd);
+  border: var(--avstand-0);
+  border-radius: var(--avstand-8);
+  color: var(--farg-vit);
+  background: var(--farg-knapp);
+  font: 700 var(--text-14) Inter, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.status-aktion button:hover {
+  background: var(--farg-knapp-fokus);
+}
+
+.status-aktion button:focus-visible {
+  outline: var(--focus-bredd) solid var(--farg-knapp-fokus);
+  outline-offset: var(--focus-bredd);
+}
+
+.meddelande {
+  min-height: 24px;
+  margin: var(--avstand-16) var(--avstand-0) var(--avstand-0);
+  font-size: var(--text-16);
+}
+
+.tom-lista {
+  width: min(var(--tabell-bredd), 100%);
+  min-height: 120px;
+  margin: var(--avstand-0);
+  padding: var(--avstand-48);
+  border: 1px solid var(--farg-ram);
+  border-radius: var(--avstand-12);
+  font-size: var(--text-16);
+}

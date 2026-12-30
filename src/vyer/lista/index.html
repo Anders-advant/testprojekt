@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mina uppgifter</title>
+    <link rel="stylesheet" href="../../variabler.css">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="vy">
+      <h1>Mina uppgifter</h1>
+
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Uppgift</th>
+            <th scope="col">Datum</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Genomgång av testplan</td>
+            <td>14 jan 2026</td>
+            <td class="status-aktion">
+              <span>Ej påbörjad</span>
+              <button type="button" aria-label="Öppna uppgiften Genomgång av testplan">Öppna</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Skicka återkoppling</td>
+            <td>16 jan 2026</td>
+            <td class="status-aktion">
+              <span>Pågår</span>
+              <button type="button" aria-label="Öppna uppgiften Skicka återkoppling">Öppna</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Arkivera prototyp</td>
+            <td>20 jan 2026</td>
+            <td class="status-aktion">
+              <span>Klart</span>
+              <button type="button" aria-label="Öppna uppgiften Arkivera prototyp">Öppna</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p id="meddelande" class="meddelande" role="status" aria-live="polite" aria-atomic="true"></p>
+    </main>
+    <script src="./lista.js"></script>
+  </body>
+</html>
